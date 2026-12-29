@@ -1,1 +1,190 @@
+* {
+    box-sizing: border-box;
+}
 
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4e4e4e;
+}
+
+/* Main Container */
+
+.container {
+    display: flex;
+    width: 94%;
+    margin: 30px auto;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    gap: 30px;
+}
+
+/* Left and Right Sections */
+
+.left {
+    width: 50%;
+}
+
+.right {
+    width: 50%;
+}
+
+/* Profile Details */
+
+.profile-details {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 25px;
+    padding: 10px;
+}
+
+/* Profile Picture */
+
+.profile-image {
+    width: 40%;
+}
+
+.profile-image img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+}
+
+/* Personal Information */
+
+.personal-info {
+    flex: 1;
+}
+
+.personal-info section {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.personal-info h3 {
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    color: #1e1e1e;
+}
+
+/* Skills Section */
+
+.skills h2 {
+    font-size: 24px;
+    color: #1e1e1e;
+    margin-bottom: 15px;
+}
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+/* Technology Icons */
+
+.technologies {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.technologies i {
+    font-size: 26px;
+    margin-right: 5px;
+}
+
+/* Skill Badge */
+
+.badge {
+    background-color: #1e293b;
+    color: white;
+    padding: 4px 7px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+/* Percentage Progress Bars */
+
+.progress-bar {
+    width: 100%;
+    height: 7px;
+    background-color: #cde1f8;
+}
+
+.progress {
+    height: 100%;
+    background-color: #0078ff;
+}
+
+/* About Me Section */
+
+.about {
+    padding-top: 5px;
+}
+
+.about h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #1e1e1e;
+    margin-top: 0;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Blue Underline */
+
+.about h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    width: 100px;
+    height: 3px;
+    background-color: #0078ff;
+}
+
+.about p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .profile-details {
+        flex-wrap: wrap;
+    }
+
+    .profile-image {
+        width: auto;
+    }
+
+    .about p {
+        font-size: 17px;
+    }
+}
